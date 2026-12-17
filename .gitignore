@@ -1,0 +1,21 @@
+# CMake / Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled binaries and objects
+*.o
+*.a
+*.so
+*.out
+chat_server
+chat_client
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.swp
+*~
